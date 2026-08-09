@@ -12,19 +12,22 @@ Researching Power Electronics Reliability with AI
 
 ## 👨‍🔬 About Me
 
-- 🎓 I am a Ph.D. student at Harbin Institute of Technology, focusing on **reliability modeling, intelligent prognostics, and health management of power electronic devices, circuits, and systems**.
-
-- 🔬 My research interests include **SiC MOSFET reliability**, **remaining useful life prediction**, **domain shift generalization**, **small-sample learning**, and **physics-informed machine learning**.
-
-- 🧠  I am currently learning **reliability modeling** at **Politecnico di Milano** under the guidance of Prof. Enrico Zio.
-
+- 🎓 I am a Ph.D. candidate at Harbin Institute of Technology, focusing on **reliability modeling, intelligent prognostics, and health management of power electronic devices, circuits, and systems**.
+- 🧠  I am currently learning **reliability modeling** at **Politecnico di Milano** under the guidance of [Prof. Enrico Zio](https://www.energia.polimi.it/en/people/zio-enrico-2/).
 - ⚡ My long-term vision is to build a closed-loop framework that integrates:
 
   **Power Electronics + AI Modeling + Circuit Hardware Deployment + Autonomous Control Feedback**
 
 ---
 
+## Academic Services
 
+**Journal Reviewer**
+
+- IEEE Transactions on Power Electronics
+- IEEE Journal of Emerging and Selected Topics in Power Electronics
+
+---
 
 ## 🛠️ Languages and Tools
 
@@ -49,7 +52,6 @@ Researching Power Electronics Reliability with AI
   <img src="https://img.shields.io/badge/Saber-Circuit%20Simulation-orange?style=flat-square" alt="Saber Simulation"/>
   <img src="https://img.shields.io/badge/PLECS-Power%20Electronics%20Simulation-red?style=flat-square" alt="PLECS Simulation"/>
 </p>
-
 
 ## 📌 Selected Research Keywords
 
