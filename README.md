@@ -20,6 +20,12 @@ Researching Power Electronics Reliability with AI
 
 ---
 
+## Featured Project
+
+[**Multi-Physics Stress-Driven Circuit Simulation and Lifetime Prediction System**](https://www.bilibili.com/video/BV1Gg7H6oEgc/)
+
+---
+
 ## Academic Services
 
 **Journal Reviewer**
