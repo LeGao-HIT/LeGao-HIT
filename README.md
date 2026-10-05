@@ -32,6 +32,7 @@ Researching Power Electronics Reliability with AI
 
 - IEEE Transactions on Power Electronics
 - IEEE Journal of Emerging and Selected Topics in Power Electronics
+- IEEE Transactions on Industry Applications
 
 ---
 
